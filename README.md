@@ -8,6 +8,9 @@ It might not be technically needed, but Blue Iris seemed to have issues running 
 [Install Ollama](https://ollama.com/download/windows)
 Launch Ollama on startup, then run `ollama run gemma4:e4b`. I created OllamaStart.bat in my startup folder so it starts on login in the right order and avoids name conflicts.
 
+See caption_image in common.py to change the model used for captions
+
+
 [Install Python. I used 3.10](https://www.python.org/downloads/)
 
 ### Run the following from a command window:

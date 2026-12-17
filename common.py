@@ -960,7 +960,7 @@ def detect(color, testtype, filePath, srcImg, mergeImg, classes, tags, acct):
     args.append(outfile)
     args.append(description)
     user, app = config.get_user_app(acct)
-    #console.run_command(app, user, 'post', args)
+    console.run_command(app, user, 'post', args)
     rawfile = cfg.debugPath + filename[0:idx] + "."+ filename[idx:]
     rawimg = Image.open(filePath).convert("RGB")
     rawimg.save(rawfile)
