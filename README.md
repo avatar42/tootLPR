@@ -1,5 +1,5 @@
 # tootLPR
-Simple script to be called from Blue Iris which marks up an image with detections and toots the result along with found plates
+Simple script to be called from Blue Iris that marks up an image with detections and toots the result along with found plates
 
 ## Set up software
 [Install Cygwin](https://www.cygwin.com/)
@@ -8,7 +8,7 @@ It might not be technically needed, but Blue Iris seemed to have issues running 
 [Install Ollama](https://ollama.com/download/windows)
 Launch Ollama on startup, then run `ollama run gemma4:e4b`. I created OllamaStart.bat in my startup folder so it starts on login in the right order and avoids name conflicts.
 
-See caption_image in common.py to change the model used for captions
+See caption_image in common.py to change the model used for captions.
 
 
 [Install Python. I used 3.10](https://www.python.org/downloads/)
@@ -54,3 +54,6 @@ In the **Alert Set** dialog, create a set to **Run a script**
 **Parameters** full path to [toolLPR.sh](https://github.com/avatar42/tootLPR/blob/main/tootLPR.sh) followed with **&ALERT_PATH**
 
 **&ALERT_PATH** is replaced with the image file name by Blue Iris
+
+## See the output
+It is posting live to my Mastodon account [Blue Iris Alerts](https://dea42.social/@bi)
