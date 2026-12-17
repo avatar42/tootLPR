@@ -1,8 +1,8 @@
 #
-## Usage: tootBI.sh &ALERT_PATH 
+## Usage: sh -x e:\tootBI\tootBI.sh &ALERT_PATH
 ## where &ALERT_PATH is like PTZ511.20240227_160001.jpg 
 ##
-#set -x
+set -x
 cd /cygdrive/e/tootBI
 PATH="/usr/bin:/cygdrive/c/Program Files/Python310/Scripts:/cygdrive/c/Program Files/Python310:$PATH"
 export ALERTS=/cygdrive/e/BlueIris/Alerts
@@ -22,4 +22,5 @@ pic=`echo $pic | sed "s!/cygdrive/e!E:!g" | sed "s!/!\\\\\\!g"`
 #which python
 #pwd
 #toot auth -i dea42.social | tee -a $LOG
+echo Calling python ./tootImg.py ${pic} | tee -a $LOG
 python ./tootImg.py ${pic} 2>&1 | tee -a $LOG

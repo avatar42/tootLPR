@@ -1,6 +1,7 @@
 #
-## Usage: tootBI.sh &ALERT_PATH 
+## Usage: C:\cygwin\bin\sh.exe -x e:\tootBI\tootBI.sh &ALERT_PATH &CAM
 ## where &ALERT_PATH is like PTZ511.20240227_160001.jpg 
+## *plate*,person,mercedesbenz,amazon,prime,smile,ups,fedex,ram,us-mail,truck_trash
 ##
 #set -x
 cd /cygdrive/e/tootBI
@@ -23,4 +24,4 @@ pic=`echo $pic | sed "s!/cygdrive/e!E:!g" | sed "s!/!\\\\\\!g"`
 #pwd
 #toot auth -i dea42.social | tee -a $LOG
 toot auth
-python ./tootLPR.py ${pic} 2>&1 | tee -a $LOG
+python ./tootLPR.py ${pic} $2 2>&1 | tee -a $LOG

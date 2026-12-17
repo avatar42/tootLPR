@@ -3,11 +3,13 @@
 # Configuration options and common methods for DeepStack utils
 """Base URL of your DeepStack server
 note trailing / on folder names"""
-dsUrl = "http://10.10.2.197:82/"
-# dsUrl = "http://192.168.2.197:82/"
-#lprUrl = "http://10.10.2.197:32168/v1/vision/alpr"
+dsUrl = "http://10.10.2.48:32168/"
+#dsUrl = "http://10.10.2.197:32168/"
+#dsUrl = "http://192.168.2.197:82/"
+#lprUrl = "http://10.10.2.197:32168/v1/image/alpr"
+ocrUrl = "http://10.10.2.48:32168/v1/image/ocr"
 #lprUrl = "http://10.10.2.183:32168/v1/image/alpr"
-lprUrl = "http://10.10.2.47:32168/v1/image/alpr"
+lprUrl = "http://10.10.2.48:32168/v1/image/alpr"
 """DeepStack started with -e MODE=Medium or -e MODE=High"""
 mode = "Medium" 
 """Where images to test with are located"""
