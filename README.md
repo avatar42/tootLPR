@@ -1,9 +1,12 @@
 # tootLPR
-Simple script to be called from Blue Iris which marks up image with detections and toots the result along with found plates
+Simple script to be called from Blue Iris which marks up an image with detections and toots the result along with found plates
 
 ## Set up software
 [Install Cygwin](https://www.cygwin.com/)
-It might not be technically needed but Blue Iris seemed to have issues running python directly.
+It might not be technically needed, but Blue Iris seemed to have issues running Python directly.
+
+[Install Ollama](https://ollama.com/download/windows)
+Launch Ollama on startup, then run `ollama run gemma4:e4b`. I created OllamaStart.bat in my startup folder so it starts on login in the right order and avoids name conflicts.
 
 [Install Python. I used 3.10](https://www.python.org/downloads/)
 
@@ -21,7 +24,7 @@ pip install toot==0.36.0
 
 toot login --instance [host name]
 
-**Note be sure to login as the user that will be running the script. In the case of Blue Iris this is generally the Administrator account.**
+**Note: be sure to log in as the user that will be running the script. For Blue Iris, this is generally the Administrator account.**
 
 ## Configure
 Edit the paths in [toolLPR.sh](https://github.com/avatar42/tootLPR/blob/main/tootLPR.sh) and [tootLPRtest.bat](https://github.com/avatar42/tootLPR/blob/main/tootLPRtest.bat)
@@ -35,15 +38,15 @@ Run [tootLPRtest.bat](https://github.com/avatar42/tootLPR/blob/main/tootLPRtest.
 ## Set up Blue Iris
 ![Screenshot](https://raw.githubusercontent.com/avatar42/tootLPR/main/Screenshot%202024-03-02%20212539.png)
 
-On the camera's **Alert** tab click on **On Alert**
+On the camera's **Alert** tab, click on **On Alert**
 
-On the **Alert Set** dialog create a set to **Run a script**
+In the **Alert Set** dialog, create a set to **Run a script**
 
 ### Fill these fields
 
-**Required AI Objects** Will call the script if any of theses objects are detected.
+**Required AI Objects** will call the script if any of these objects are detected.
 
-**File** Full path the the sh command
+**File** Full path to the sh command
 
 **Parameters** full path to [toolLPR.sh](https://github.com/avatar42/tootLPR/blob/main/tootLPR.sh) followed with **&ALERT_PATH**
 
